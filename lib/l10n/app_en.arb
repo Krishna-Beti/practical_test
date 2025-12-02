@@ -1,0 +1,22 @@
+{
+  "receiveTimeoutError": "The server took too long to respond. Please try again.",
+  "sendTimeoutError": "Sending data took too long. Please try again.",
+  "badResponseError": "The server returned an invalid response.",
+  "requestNotFoundError": "The requested resource was not found.",
+  "internalServerError": "Internal Server Error",
+  "somethingWentWrongError": "Something went wrong. Please try again.",
+  "badRequestError": "Bad Request: The server could not understand the request due to invalid syntax.",
+  "unauthorizedError": "Unauthorized: You must authenticate yourself to get the requested response.",
+  "forbiddenError": "Forbidden: You do not have permission to access this resource.notFoundError",
+  "notFoundError": "Not Found: The server could not find the requested resource.",
+  "unprocessedEntityError": "Unprocessable Entity: The server understands the content type of the request entity, but it could not process the instructions.",
+  "badGatewayError": "Bad Gateway: The server received an invalid response while acting as a gateway or proxy.",
+  "serviceUnavailableError": "Service Unavailable: The server is currently unavailable (overloaded or down for maintenance).",
+  "gatewayTimeoutError": "Gateway Timeout: The server, while acting as a gateway or proxy, did not receive a timely response from an upstream server.",
+  "connectionTimeoutError": "The connection timed out. Please try again.",
+  "requestCancelledError": "The request was cancelled.",
+  "internetConnectionError": "You’re offline, Connect Wifi or Network!",
+  "refresh": "Refresh",
+  "retry": "Retry",
+  "noData": "No Data Found"
+}
